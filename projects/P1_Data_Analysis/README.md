@@ -1,4 +1,4 @@
-# Mini Project · Do Credit Card Taxi Riders Tip More Than Cash Riders?
+# Mini Project · Do Credit Card Taxi Riders Tip More Than Cash Riders?**
 
 **Question:** Do taxi riders who pay by credit card tip more, as a share of the fare, than riders who pay with cash?
 **Data:** NYC Taxi Rides (`taxis`) — https://raw.githubusercontent.com/mwaskom/seaborn-data/master/taxis.csv (not uploaded) · 6,389 × 15 after cleaning (added `tip_pct`; dropped 44 rows with missing `payment`)
